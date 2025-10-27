@@ -1,7 +1,7 @@
 {
     "name": "link-vault",
     "version": "0.0.0",
-    "description": "a place to store useful link so that you will not forget them",
+    "description": "A place to store useful link so that you will not forget them",
     "dependencies": {
         "@iconify/react": "^6.0.2",
         "@tanstack/react-query": "^5.90.2",
